@@ -78,17 +78,21 @@ alt="Origine 12月の営業カレンダー"
 <footer>© <span id="year"></span> Origine</footer>
 <script>
 // ▼ 毎月ここだけ更新すれば営業日を変更できます。
+
+  
 const CONFIG = {
   formUrl: 'https://forms.gle/rfAsaBjeVv8i6XkZ8',
   instagramUrl: '',
   // Googleフォームで11月の営業日・商品・受取時間を設定し、テスト後に true に変更してください。
   bookingOpen: true,
   dates: [
-    {date:'2026-11-01',time:'13:00〜17:00',venue:'tonaride'},
-    {date:'2026-11-09',time:'13:00〜17:00',venue:'tonaride'},
-    {date:'2026-11-23',time:'13:00〜17:00',venue:'tonaride'},
-    {date:'2026-11-30',time:'13:00〜17:00',venue:'tonaride'}
-  ]
+
+    dates: [
+  {date:'2026-12-07',time:'13:00〜18:00',venue:'Tonaride'},
+  {date:'2026-12-13',time:'13:00〜18:00',venue:'Tonaride'},
+  {date:'2026-12-20',time:'13:00〜18:00',venue:'Tonaride'}
+]
+  
 };
 const dates=document.getElementById('dates');
 const today=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
